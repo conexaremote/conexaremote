@@ -12,7 +12,7 @@ Official Website: **[conexaremote.com](https://conexaremote.com)**
 - **Sub-50ms Latency:** High-performance hardware video capture & encoding (Windows DXGI Desktop Duplication, macOS ScreenCaptureKit) for fluid 60 FPS remote management.
 - **Enterprise Security:** TLS 1.3 signaling + DTLS/SRTP end-to-end encryption. No intermediate servers record or relay video streams.
 - **Data Sovereignty:** Signaling & STUN/TURN infrastructure 100% hosted in the European Union (Romania). No third-party trackers.
-- **Fair Pricing Model:** Permanent free tier (1 concurrent connection, zero timeouts). Professional tier at 29 €/mo for 2 concurrent active sessions (+5 €/mo per extra concurrent slot) with unlimited technician accounts and unlimited endpoint deployments.
+- **Fair Pricing Model:** Permanent free tier (1 concurrent connection, zero timeouts). Professional tier at 19 €/mo (194 €/year) for 2 concurrent active sessions (+5 €/mo per extra concurrent slot) with unlimited technician accounts and unlimited endpoint deployments.
 
 ---
 
@@ -32,6 +32,8 @@ brew install conexaremote
 
 ### 🛠️ Interactive Diagnostics & Tools
 
+- **Concurrent Session Cost Calculator:** [conexaremote.com/calculator.html](https://conexaremote.com/calculator.html)
+- **ISV, ERP & POS Partner Program:** [conexaremote.com/partners-isv.html](https://conexaremote.com/partners-isv.html)
 - **WebRTC P2P Diagnostic Tester:** [conexaremote.com/p2p-test.html](https://conexaremote.com/p2p-test.html)
 - **Direct Protocol Deep-Linking:** [conexaremote.com/connect.html](https://conexaremote.com/connect.html)
 
@@ -45,4 +47,5 @@ brew install conexaremote
 - 💬 **Reddit:** [u/conexaremote](https://www.reddit.com/user/conexaremote)
 - 🎵 **TikTok:** [@conexaremoteapp](https://www.tiktok.com/@conexaremoteapp)
 - ✍️ **Medium:** [@conexaremote](https://medium.com/@conexaremote)
+- 📝 **Dev.to:** [dev.to/conexaremote](https://dev.to/conexaremote)
 - 📝 **Hashnode:** [conexaremote.hashnode.dev](https://conexaremote.hashnode.dev)
